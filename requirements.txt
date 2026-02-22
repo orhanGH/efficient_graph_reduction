@@ -1,0 +1,29 @@
+# Core
+torch>=2.0
+
+# PyTorch Geometric & compiled ops 
+torch-geometric>=2.4
+pyg-lib>=0.4.0
+torch-scatter>=2.1.2
+torch-sparse>=0.6.18
+torch-cluster>=1.6.3
+torch-spline-conv>=1.2.2
+
+# Benchmarks / datasets
+ogb>=1.3
+
+# Math & utilities
+numpy>=1.23
+scipy>=1.10
+scikit-learn>=1.2
+tqdm>=4.66
+psutil>=5.9
+h5py>=3.9
+
+# Graph processing & coarsening stack
+networkx>=3.0
+pygsp>=0.5.1
+sortedcontainers>=2.4.0
+
+# Optional (method-specific, safe to include)
+deeprobust>=0.2
